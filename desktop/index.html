@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Step by Step</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="brand"><span class="logo">↗</span><div><h1>Step by Step</h1><p id="tagline">Elke stap brengt je verder.</p></div></div><button id="language" class="light">English</button></header>
+    <section id="auth" class="panel auth">
+      <h2 id="welcome">Welkom bij Step by Step</h2>
+      <p id="intro">Kleine stappen. Grote vooruitgang.</p>
+      <div class="tabs"><button id="loginTab" class="tab active">Inloggen</button><button id="registerTab" class="tab">Account maken</button></div>
+      <label id="nameLabel" class="hidden">Naam<input id="name" autocomplete="name" placeholder="Je naam"></label>
+      <label>E-mailadres<input id="email" type="email" autocomplete="email" placeholder="naam@voorbeeld.nl"></label>
+      <label>Wachtwoord<input id="password" type="password" autocomplete="current-password" placeholder="Minimaal 6 tekens"></label>
+      <button id="submit" class="primary wide">Inloggen</button>
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+    <section id="home" class="hidden">
+      <div class="hero"><div><p class="eyebrow" id="hello">FIJN DAT JE ER BENT</p><h2 id="homeTitle">Welkom terug!</h2><p id="homeSub">Kies een uitdaging die bij je past.</p></div><button id="logout" class="light">Uitloggen</button></div>
+      <div class="progress panel"><div class="progressline"><div><h3 id="progressTitle">Jouw voortgang</h3><p id="progressCount">0 van 4 uitdagingen afgerond</p></div><strong id="percent">0%</strong></div><div class="track"><div id="bar"></div></div></div>
+      <h2 id="challengesTitle" class="sectionTitle">Kies je wandeluitdaging</h2>
+      <div id="challenges" class="challengeList"></div>
+      <p class="safety" id="safety">Wandel op je eigen tempo. Gebruik je rollator en vraag hulp als dat nodig is. Stop als je je niet goed voelt.</p>
+    </section>
+    <footer>Step by Step · Rustig aan, stap voor stap.</footer>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>
