@@ -1,0 +1,24 @@
+{
+  "name": "step-by-step-desktop",
+  "version": "1.0.0",
+  "description": "Step by Step wandeluitdagingen voor Windows",
+  "main": "main.js",
+  "author": "Step by Step",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "nl.stepbystep.desktop",
+    "productName": "Step by Step",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "index.html", "renderer.js", "style.css"],
+    "win": { "target": ["nsis"], "artifactName": "Step-by-Step-Setup-${version}.${ext}" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "createStartMenuShortcut": true }
+  }
+}
