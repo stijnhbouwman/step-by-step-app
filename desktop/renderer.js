@@ -37,7 +37,7 @@ $('submit').onclick=async()=>{
    if(!name){showMessage(t().bad);return;}
    const result=await authRequest('signUp',{email,password,returnSecureToken:true});
    await authRequest('sendOobCode',{requestType:'VERIFY_EMAIL',idToken:result.idToken});
-   await authRequest('delete',{idToken:result.idToken}).catch(()=>{});
+   token=null;
    showMessage(t().sent,true);setMode('login');
   }else{
    const result=await authRequest('signInWithPassword',{email,password,returnSecureToken:true});
