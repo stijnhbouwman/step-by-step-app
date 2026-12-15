@@ -14,3 +14,5 @@ Every push to `main` runs the Android build workflow. When it succeeds, download
 - Walking challenges and progress tracking
 
 The account in this first version is stored on the device; it is not a cloud account.
+
+Android builds are configured through GitHub Actions. The debug APK is published as the `Step-by-Step-debug-apk` workflow artifact after a successful build.
